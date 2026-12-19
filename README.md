@@ -40,7 +40,7 @@ Los errores de negocio (400, 401, 403, 404, 409) pasan tal cual al FrontEnd y no
 
 ## CORS
 
-Los orígenes permitidos se configuran con `CORS_ORIGENES` (por defecto `http://localhost,http://localhost:5173`). Solo se permiten las cabeceras `Authorization`, `Content-Type` y `X-Correlacion-Id`.
+Los orígenes permitidos se configuran con `CORS_ORIGENES` (por defecto `http://localhost,http://localhost:4200,http://localhost:5173`). Solo se permiten las cabeceras `Authorization`, `Content-Type` y `X-Correlacion-Id`.
 
 ## Monitoreo
 

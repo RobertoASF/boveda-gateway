@@ -15,7 +15,7 @@ spring:
           globalcors:
             cors-configurations:
               '[/api/**]':
-                allowed-origins: ${CORS_ORIGENES:http://localhost,http://localhost:5173}
+                allowed-origins: ${CORS_ORIGENES:http://localhost,http://localhost:4200,http://localhost:5173}
                 allowed-methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
                 allowed-headers: Authorization,Content-Type,X-Correlacion-Id
                 exposed-headers: X-Correlacion-Id

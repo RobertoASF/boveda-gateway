@@ -21,6 +21,7 @@
         <java.version>21</java.version>
         <spring-cloud.version>2026.0.1</spring-cloud.version>
         <jacoco.version>0.8.16</jacoco.version>
+        <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
         <sonar.projectKey>boveda-gateway</sonar.projectKey>
         <sonar.projectName>boveda-gateway</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
@@ -62,6 +63,15 @@
 
     <build>
         <finalName>app</finalName>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.sonarsource.scanner.maven</groupId>
+                    <artifactId>sonar-maven-plugin</artifactId>
+                    <version>${sonar-maven-plugin.version}</version>
+                </plugin>
+            </plugins>
+        </pluginManagement>
         <plugins>
             <plugin>
                 <groupId>org.springframework.boot</groupId>
